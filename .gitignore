@@ -1,0 +1,72 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+env/
+ENV/
+.venv/
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+log.txt
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy and Pylint
+.mypy_cache/
+.pylint.d/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Local development settings
+.env.local
+.env.test
+.env.production
+
+# FastAPI-specific
+__pypackages__/
+uvicorn.log
